@@ -392,7 +392,7 @@ git push
 | 🟡 P2 | Best LMS for Manufacturing | manufacturing learning management system, manufacturing lms | 100-1K / $141 | ✅ 已发布 |
 | 🟡 P2 | Blended Learning LMS: Best Platforms Compared | blended learning lms, blended learning platform | 100-1K / $194 | ✅ 已发布 |
 | 🟢 P3 | Best Microlearning Platforms (2026) | micro learning platforms, microlearning platform | 100-1K / $92 | ✅ 已发布 |
-| 🟢 P3 | Best Corporate Learning & Development Platforms | learning and development platforms, corporate learning platforms | 500-1K / $115-175 | ⬜ 待写 |
+| 🟢 P3 | Best Corporate Learning & Development Platforms | learning and development platforms, corporate learning platforms | 500-1K / $115-175 | ✅ 已发布 |
 | 🟢 P3 | Best Training Management Software | training management software, employee training tracking software | 100-1K / $114-126 | ⬜ 待写 |
 
 ### 6.3 高 CPC 买家意图选题 · 第三批（同一份 Keyword Planner 数据 2026-07-10 再挖）
