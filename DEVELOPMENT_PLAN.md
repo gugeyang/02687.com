@@ -411,7 +411,7 @@ git push
 | 🟡 P2 | Custom LMS Development vs Off-the-Shelf: Build or Buy? | custom lms, custom learning management system | 500 / $155 | ✅ 已发布 |
 | 🟢 P3 | Best LMS with Built-In Authoring Tools | lms authoring tools, lms with authoring tools, lms authoring software | 50 / $88 | ✅ 已发布 |
 | 🟢 P3 | Best Mobile LMS Apps for On-the-Go Training | learning management system app, mobile lms | 50 / $91 | ✅ 已发布 |
-| 🟢 P3 | Best LMS for Government & Public Sector | government lms, public sector learning management system | 50 / $60 | ⬜ 待写 |
+| 🟢 P3 | Best LMS for Government & Public Sector | government lms, public sector learning management system | 50 / $60 | ✅ 已发布 |
 | 🟢 P3 | Best Video Learning Platforms for Training | video learning platforms, video training platform | 50 / $49 | ⬜ 待写 |
 
 **当前已覆盖的核心关键词（禁止重复）：**
